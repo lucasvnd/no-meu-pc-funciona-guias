@@ -28,10 +28,21 @@ Hoje o canal testa os programas num **Linux Debian ARM64 dentro de um container*
 | anydoc (Firecrawl) | Transforma Word, Excel, PowerPoint, PDF e outros em texto simples (Markdown) | EP1 | [guias/firecrawl-anydoc.md](guias/firecrawl-anydoc.md) |
 | Puck | Editor visual para montar páginas arrastando blocos, para quem usa React | EP2 | [guias/puckeditor-puck.md](guias/puckeditor-puck.md) |
 | Remotion | Cria vídeos escrevendo código | EP3 | [guias/remotion-dev-remotion.md](guias/remotion-dev-remotion.md) |
-
-## Em breve (Teste #13 em diante)
-
-Os próximos guias entram a partir do Teste #13. Quando um deles for publicado, aparece na tabela acima.
+| catj | Mostra um arquivo JSON como uma lista de linhas, cada uma com o caminho até o valor (por exemplo `.itens[0].produto = "pão"`). | Teste #13 | [guias/soheilpro-catj.md](guias/soheilpro-catj.md) |
+| bat | Mostra o conteúdo de um arquivo no terminal como o `cat`, mas com cores, número de linha e o nome do arquivo no topo. | Teste #14 | [guias/sharkdp-bat.md](guias/sharkdp-bat.md) |
+| pandoc | Converte documentos entre formatos, por exemplo de Markdown para HTML ou para Word (.docx). | Teste #15 | [guias/jgm-pandoc.md](guias/jgm-pandoc.md) |
+| fkill-cli | Encerra processos (programas rodando) pelo nome ou pelo número (PID), pela linha de comando. | Teste #16 | [guias/sindresorhus-fkill-cli.md](guias/sindresorhus-fkill-cli.md) |
+| ripgrep (rg) | Procura um texto dentro de todos os arquivos de uma pasta, muito rápido. | Teste #17 | [guias/burntsushi-ripgrep.md](guias/burntsushi-ripgrep.md) |
+| ChartDB | Programa que roda no navegador para desenhar e visualizar o esquema de um banco de dados (tabelas e campos) como diagrama. | Teste #18 | [guias/chartdb-chartdb.md](guias/chartdb-chartdb.md) |
+| HTTPie | Cliente de linha de comando para fazer pedidos HTTP (acessar APIs e sites) com comandos fáceis de ler e resposta colorida. | Teste #19 | [guias/httpie-cli.md](guias/httpie-cli.md) |
+| jq | Filtra e transforma dados JSON pela linha de comando: escolhe campos, filtra por condição, faz contas. | Teste #20 | [guias/jqlang-jq.md](guias/jqlang-jq.md) |
+| unfluff | Extrai o texto principal de uma página web em HTML, tirando menus, propagandas e o resto. | Teste #21 | [guias/ageitgey-node-unfluff.md](guias/ageitgey-node-unfluff.md) |
+| screenshoteer | Promete tirar uma foto (captura de tela) de uma página web pela linha de comando, usando um navegador embutido (Puppeteer). | Teste #22 | [guias/vladocar-screenshoteer.md](guias/vladocar-screenshoteer.md) |
+| JSON Crack | Editor no navegador que transforma um JSON em um grafo (caixinhas ligadas) para enxergar a estrutura. | Teste #23 | [guias/aykutsarac-jsoncrack-com.md](guias/aykutsarac-jsoncrack-com.md) |
+| OSV-Scanner | Procura em um projeto as bibliotecas que têm falhas de segurança conhecidas, consultando a base pública osv.dev. | Teste #24 | [guias/google-osv-scanner.md](guias/google-osv-scanner.md) |
+| zizmor | Analisa arquivos de workflow do GitHub Actions (os `.yml` em `.github/workflows`) e aponta brechas de segurança. | Teste #25 | [guias/zizmorcore-zizmor.md](guias/zizmorcore-zizmor.md) |
+| glow | Mostra arquivos Markdown no terminal já formatados: títulos, listas, citações e tabelas. | Teste #26 | [guias/charmbracelet-glow.md](guias/charmbracelet-glow.md) |
+| Terminalizer | Grava o que você faz no terminal e promete gerar um GIF animado (ou vídeo) dessa gravação. | Teste #27 | [guias/faressoft-terminalizer.md](guias/faressoft-terminalizer.md) |
 
 ## Como comentar REPO
 

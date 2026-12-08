@@ -13,7 +13,6 @@ A ideia seria para quem quer automatizar capturas de páginas. **No nosso teste,
 ## O que testamos
 
 - **Sistema:** Linux Debian ARM64 dentro de um container (caixa isolada). Windows e Mac: não testados.
-- **Data:** 2026 (Teste #22 do canal).
 - **Veredito:** NÃO funciona (no nosso teste).
 - **Detalhe:** O pacote instala (screenshoteer 1.1.1, com Puppeteer 4.0.1 embutido), mas não gerou nenhuma imagem. Foi testado com Chromium 156 do `apt`.
 - **Causa:** o projeto chama o navegador sem nenhuma opção (`puppeteer.launch()`) e não oferece `--no-sandbox`. Num container, rodando como administrador (root) e sem user namespaces, o navegador recusa abrir. Isso é limite do projeto neste ambiente. **Não testamos fora do container**, então não sabemos se funciona num computador comum.

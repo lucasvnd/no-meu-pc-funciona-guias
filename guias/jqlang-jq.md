@@ -13,7 +13,6 @@ Para quem lida com JSON de APIs ou arquivos e quer extrair só o que interessa.
 ## O que testamos
 
 - **Sistema:** Linux Debian ARM64 dentro de um container (caixa isolada). Windows e Mac: não testados.
-- **Data:** 2026 (Teste #20 do canal).
 - **Veredito:** Funciona.
 - **Detalhe:** Versão 1.8.2, sem ajustes. Filtramos três alunos e ele devolveu só Ana e Cíntia (nota 8 ou mais), com acento certo.
 - **Tempo de instalação:** 18,3 s (instalar o `curl` e baixar o binário linux-arm64 do release).
@@ -26,6 +25,17 @@ Testado em Debian (container ARM64, imagem `debian:bookworm`). O `curl` precisa 
 
 ```bash
 curl -L -o /usr/local/bin/jq https://github.com/jqlang/jq/releases/latest/download/jq-linux-arm64 && chmod +x /usr/local/bin/jq && jq --version
+```
+
+Crie um arquivo chamado `t.json` com este conteúdo:
+
+```json
+{"alunos":[{"nome":"Ana","nota":9},{"nome":"Beto","nota":6},{"nome":"Cíntia","nota":8}]}
+```
+
+Depois rode:
+
+```bash
 jq '.alunos[] | select(.nota >= 8) | .nome' t.json
 jq '[.alunos[].nota] | add / length' t.json
 ```

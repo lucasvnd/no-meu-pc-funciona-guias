@@ -13,7 +13,6 @@ Para quem quer desenhar a estrutura de um banco de dados ou entender uma que já
 ## O que testamos
 
 - **Sistema:** Linux Debian ARM64 dentro de um container (caixa isolada). Windows e Mac: não testados.
-- **Data:** 2026 (Teste #18 do canal).
 - **Veredito:** Funciona, com um ajuste de memória.
 - **Detalhe:** Rodamos a partir do código-fonte (versão 1.21.0, commit `ee95448d`). O app abriu no navegador e criamos a tabela `alunos` com os campos `matrícula` e `série`, com acentos corretos. O nome de tabela vazio não foi aceito (ficou o anterior, "alunos").
 - **Tempo de instalação:** cerca de 3 min 45 s no caminho que deu certo (`npm install` ~1 min, 760 pacotes, mais build de 2 min 40 s).

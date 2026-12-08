@@ -13,7 +13,6 @@ Para quem lê arquivos `.md` (README, anotações) no terminal e quer uma leitur
 ## O que testamos
 
 - **Sistema:** Linux Debian ARM64 dentro de um container (caixa isolada). Windows e Mac: não testados.
-- **Data:** 2026 (Teste #26 do canal).
 - **Veredito:** Funciona, com a ressalva do terminal.
 - **Detalhe:** Mostramos uma lista de compras em Markdown. Saíram formatados título, itens `[✓]`/`[ ]`, citação e tabela, com os acentos certos. Versão 3.1.0.
 - **Tempo de instalação:** 14,5 s (pelo repositório `apt` oficial da Charm).

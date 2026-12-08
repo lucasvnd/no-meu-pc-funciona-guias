@@ -13,7 +13,6 @@ Para quem desenvolve ou testa APIs e quer enviar pedidos e ler a resposta sem mo
 ## O que testamos
 
 - **Sistema:** Linux Debian ARM64 dentro de um container (caixa isolada). Windows e Mac: não testados.
-- **Data:** 2026 (Teste #19 do canal).
 - **Veredito:** Funciona, com um ajuste só em ambiente sem terminal.
 - **Detalhe:** Versão 3.2.4. Mandamos "São Paulo" com acento e a resposta voltou certa; quando erramos o número, ele explicou o erro.
 - **Tempo de instalação:** 46,9 s (ambiente virtual do Python mais `pip`).

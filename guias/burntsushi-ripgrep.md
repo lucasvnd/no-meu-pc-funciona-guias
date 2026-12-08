@@ -13,7 +13,6 @@ Para quem precisa achar onde uma palavra ou trecho aparece num projeto ou numa p
 ## O que testamos
 
 - **Sistema:** Linux Debian ARM64 dentro de um container (caixa isolada). Windows e Mac: não testados.
-- **Data:** 2026 (Teste #17 do canal).
 - **Veredito:** Funciona (no terminal de verdade; veja a ressalva em erros).
 - **Detalhe:** Procuramos a palavra "ação" numa pasta. Ele mostrou o arquivo, a linha e o trecho, com o acento certo. Versão 13.0.0 (a do `apt`, antiga).
 - **Tempo de instalação:** 31 s (medido com outras instalações rodando juntas).

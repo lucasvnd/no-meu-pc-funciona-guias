@@ -13,7 +13,6 @@ Para quem lê arquivos de código ou de configuração no terminal e quer uma le
 ## O que testamos
 
 - **Sistema:** Linux Debian ARM64 dentro de um container (caixa isolada). Windows e Mac: não testados.
-- **Data:** 2026 (Teste #14 do canal).
 - **Veredito:** Funciona, com um ajuste no Debian.
 - **Detalhe:** Mostramos um arquivo Python: saiu colorido, com número de linha e nome do arquivo. Versão 0.22.1 (a do `apt`, que é antiga).
 - **Tempo de instalação:** 9,9 s (medido com outras instalações rodando juntas).

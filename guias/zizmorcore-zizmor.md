@@ -13,7 +13,6 @@ Para quem mantém repositórios no GitHub e quer checar se a automação tem err
 ## O que testamos
 
 - **Sistema:** Linux Debian ARM64 dentro de um container (caixa isolada). Windows e Mac: não testados.
-- **Data:** 2026 (Teste #25 do canal).
 - **Veredito:** Funciona.
 - **Detalhe:** Escrevemos um workflow de propósito com uma brecha. O zizmor apontou `error[template-injection]`, `error[dangerous-triggers]` e `warning[excessive-permissions]`, com resumo `7 findings (4 suppressed...)`. Versão 1.33.1.
 - **Tempo de instalação:** 5,1 s.

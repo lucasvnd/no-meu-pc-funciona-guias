@@ -13,7 +13,6 @@ Para quem escreve em texto simples e precisa entregar em outro formato, ou quer 
 ## O que testamos
 
 - **Sistema:** Linux Debian ARM64 dentro de um container (caixa isolada). Windows e Mac: não testados.
-- **Data:** 2026 (Teste #15 do canal).
 - **Veredito:** Funciona.
 - **Detalhe:** Convertemos um texto em Markdown para HTML e para Word. Os acentos (relatório, maçã, pão) saíram corretos no HTML. Versão 2.17.1.1 (a do `apt`, bem mais antiga que a atual).
 - **Tempo de instalação:** 21 s (medido com outras instalações rodando juntas).

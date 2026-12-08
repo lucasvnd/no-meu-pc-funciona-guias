@@ -13,7 +13,6 @@ Para quem tem um programa travado ou rodando em segundo plano e quer encerrá-lo
 ## O que testamos
 
 - **Sistema:** Linux Debian ARM64 dentro de um container (caixa isolada). Windows e Mac: não testados.
-- **Data:** 2026 (Teste #16 do canal).
 - **Veredito:** Funciona, com um ajuste no Linux.
 - **Detalhe:** Abrimos um processo em segundo plano e o `fkill` o encerrou pelo nome; ele sumiu da lista. Versão 9.0.0, Node v22.23.5.
 - **Tempo de instalação:** 150 s (teto, medido com outras instalações juntas) mais 2,5 s para o `psmisc`.

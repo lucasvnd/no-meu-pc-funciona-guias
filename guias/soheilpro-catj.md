@@ -13,7 +13,6 @@ Para quem precisa olhar um JSON grande e achar rápido onde está cada valor, se
 ## O que testamos
 
 - **Sistema:** Linux Debian ARM64 dentro de um container (caixa isolada). Windows e Mac: não testados.
-- **Data:** 2026 (Teste #13 do canal).
 - **Veredito:** Funciona.
 - **Detalhe:** Rodamos o caminho do README com um pedido de padaria ("Padaria do Zé", "pão", "café") e a saída conferiu. Versão 1.0.4, Node v22.23.5.
 - **Tempo de instalação:** 146 s no total, medido com outras instalações rodando juntas na mesma máquina, então é um teto. O `npm install` em si levou cerca de 1 s.

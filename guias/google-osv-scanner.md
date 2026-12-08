@@ -13,7 +13,6 @@ Para quem quer saber se as dependências de um projeto têm vulnerabilidades já
 ## O que testamos
 
 - **Sistema:** Linux Debian ARM64 dentro de um container (caixa isolada). Windows e Mac: não testados.
-- **Data:** 2026 (Teste #24 do canal).
 - **Veredito:** Funciona.
 - **Detalhe:** Escrevemos um `requirements.txt` com duas bibliotecas antigas de Python (`django==3.0.0` e `requests==2.19.0`). Resultado: `Total 5 packages affected by 48 known vulnerabilities (5 Critical, 19 High, 20 Medium, 4 Low, 0 Unknown)`. Os pacotes foram django, requests, urllib3, idna e certifi (os três últimos entraram como dependências resolvidas pela ferramenta). Versão 2.7.1.
 - **Tempo de instalação:** 8,0 s.

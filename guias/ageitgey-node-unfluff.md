@@ -13,7 +13,6 @@ Para quem precisa pegar só o texto de uma notícia ou artigo salvo em HTML.
 ## O que testamos
 
 - **Sistema:** Linux Debian ARM64 dentro de um container (caixa isolada). Windows e Mac: não testados.
-- **Data:** 2026 (Teste #21 do canal).
 - **Veredito:** Funciona, com um ajuste de idioma.
 - **Detalhe:** Sem dizer o idioma, o campo `text` veio vazio na página de teste e, num artigo de 3 parágrafos, trouxe só 1. Com `--lang=pt`, extraiu o texto certo, com acento. O README avisa que o algoritmo depende do idioma.
 - **Tempo de instalação:** 4,7 s (`npm install -g unfluff`); 5,9 s contando o clone.

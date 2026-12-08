@@ -13,7 +13,6 @@ A ideia seria para quem faz tutoriais e quer mostrar comandos em GIF. **No nosso
 ## O que testamos
 
 - **Sistema:** Linux Debian ARM64 dentro de um container (caixa isolada). Windows e Mac: não testados.
-- **Data:** 2026 (Teste #27 do canal).
 - **Veredito:** NÃO funciona (a promessa principal do README, gerar o GIF, falhou).
 - **Detalhe:** Versão 0.12.0, com Node 16.20.2.
 - **Funcionou:** `terminalizer record demo` (criou `demo.yml` de 3177 bytes) e `terminalizer play demo` (reproduz a sessão).

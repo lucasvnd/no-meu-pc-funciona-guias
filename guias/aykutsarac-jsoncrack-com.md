@@ -13,7 +13,6 @@ Para quem quer entender visualmente um JSON grande ou complexo.
 ## O que testamos
 
 - **Sistema:** Linux Debian ARM64 dentro de um container (caixa isolada). Windows e Mac: não testados.
-- **Data:** 2026 (Teste #23 do canal).
 - **Veredito:** Funciona.
 - **Detalhe:** Rodamos o caminho do README (`pnpm dev:www`) a partir do código-fonte (commit `c30e379`) e a tela respondeu no navegador. Colamos um JSON em português (`{"nome":"Colégio São José","série":"1º ano","alunos":["Ana","Beto","Cíntia"]}`) e virou grafo, com os acentos certos.
 - **Tempo de instalação:** 55,8 s (`pnpm install`, pnpm 10.20). O servidor ficou pronto em 388 ms, mas a primeira página demora cerca de 18 s para compilar.

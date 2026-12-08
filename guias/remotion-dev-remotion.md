@@ -16,9 +16,9 @@ Para quem tem alguma familiaridade com código, ou usa uma IA para escrever o c�
 
 - **Sistema principal:** Linux Debian ARM64 dentro de um container, com Node 22, em 01/12/2026 (versão 4.0.548, commit `9d64310`).
 - **Resultado no Linux:** o vídeo saiu completo (MP4 1920x1080, 5 segundos, 30 quadros por segundo, 150 quadros), com som, acento e animação. A instalação levou cerca de 26 segundos. Mas o primeiro render falhou por falta de bibliotecas do sistema (veja "Erros comuns").
-- **Windows e macOS, só em máquina virtual de CI:** rodamos o mesmo teste (criar o projeto e gerar o vídeo) em máquinas virtuais do GitHub Actions, com Windows (`windows-latest`) e macOS (`macos-latest`, ARM64). Em ambos o projeto foi criado e o vídeo saiu, sem erro. Isso é **diferente de testar num computador de uma pessoa comum**: são máquinas de teste automáticas, recém-criadas, e ninguém usou o programa com a mão. O registro completo fica nos arquivos internos do canal (não públicos).
+- **Windows e macOS, só em máquina virtual de CI:** rodamos o mesmo teste (criar o projeto e gerar o vídeo) em máquinas virtuais do GitHub Actions, com Windows (`windows-latest`) e macOS (`macos-latest`, ARM64). Em ambos o projeto foi criado e o vídeo saiu, sem erro. Isso é **diferente de testar num computador de uma pessoa comum**: são máquinas de teste automáticas, recém-criadas, e ninguém usou o programa com a mão.
 - **Nota do canal:** 8,5 de 10. Veredito: Excelente.
-- **Episódio:** ainda sem link direto nos nossos registros. Veja o canal: https://www.youtube.com/@nomeupcfunc_br
+- **Episódio:** veja o canal em https://www.youtube.com/@nomeupcfunc_br
 
 ## Instalação
 

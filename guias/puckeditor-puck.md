@@ -16,7 +16,7 @@ Para quem já tem ou vai criar um site em React e quer que outras pessoas editem
 - **Data:** 29/11/2026 (commit `aea29a7`; pacote `create-puck-app` 0.24.2).
 - **Resultado:** funcionou **depois de ajustes nossos**. Criamos o app de exemplo, arrastamos blocos, escrevemos texto em português, clicamos em Publish e a página publicada apareceu certinha, com acentos. Mas o app recém-criado abriu com erro 500 até trocarmos um arquivo (veja "Erros comuns").
 - **Limites do que vimos:** o app de exemplo tem um único tipo de bloco, e as páginas ficam num arquivo `database.json`, não num banco de dados de verdade. Se esse arquivo ficar corrompido, o editor deixa de abrir (erro 500).
-- **Nota do canal:** 7,3 de 10. Veredito do dono: "Aprovo".
+- **Nota do canal:** 7,3 de 10.
 - **Episódio:** https://youtu.be/KpyjlQrK_QE
 
 ## Instalação

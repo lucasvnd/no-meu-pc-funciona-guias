@@ -16,7 +16,7 @@ O script só trata os caracteres do bloco Tags. Outros invisíveis (largura zero
 
 ## O que testamos
 
-No Windows 11, com Python, num arquivo de exemplo de padaria: o arquivo parecia um aviso comum sobre encomendas, e o script mostrou 55 caracteres escondidos na linha 5, com o texto da instrução que estava ali. Em Linux e Mac não testamos.
+Em 02/01/2027, no Windows 11, com Python 3.13, num arquivo de exemplo de padaria: o arquivo parecia um aviso comum sobre encomendas, e o script mostrou 55 caracteres escondidos na linha 5, com o texto da instrução que estava ali. Com `--limpar`, a cópia gravada deu 0 caracteres escondidos. Também baixamos o script com o `curl.exe` abaixo. Em Linux e Mac não testamos.
 
 ## Instalação
 
@@ -59,6 +59,7 @@ python3 revelar.py pedido.txt
 ## Erros comuns
 
 - `python` não é reconhecido: o Python não está instalado ou não está no PATH.
+- Arquivo salvo em UTF-16 (por exemplo, criado com `>` no Windows PowerShell): o script responde 0 mesmo havendo texto escondido. Salve o arquivo como UTF-8 antes.
 - `FileNotFoundError`: o nome do arquivo está errado ou ele está em outra pasta.
 - Arquivo do Word ou PDF: o script lê texto puro. Copie o conteúdo para um arquivo `.txt` antes.
 

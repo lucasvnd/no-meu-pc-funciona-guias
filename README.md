@@ -19,7 +19,7 @@ Também não usamos palavras como "seguro" ou "não rouba dados". Testar um prog
 Hoje o canal testa os programas num **Linux Debian ARM64 dentro de um container** (uma "caixa" isolada dentro do computador). Isso quer dizer que:
 
 - **Linux**: é onde está a maior parte dos testes. Mesmo assim, é um Debian específico, e o seu Linux pode ser diferente.
-- **Windows e Mac**: o canal **ainda não testou** na maioria dos guias. Nesses casos, os passos são da documentação oficial e vêm marcados com ⚠️. A única exceção até agora é o guia do Remotion, que também rodou em máquinas virtuais do GitHub (Windows e macOS). Isso está explicado no próprio guia, e não é o mesmo que testar no computador de uma pessoa comum.
+- **Windows e Mac**: o canal **ainda não testou** na maioria dos guias. Nesses casos, os passos são da documentação oficial e vêm marcados com ⚠️. As exceções até agora são o guia do Remotion, que também rodou em máquinas virtuais do GitHub (Windows e macOS), e o do revelar.py, testado no Windows 11. Cada guia explica o que foi testado.
 
 ## Guias disponíveis
 
@@ -43,6 +43,7 @@ Hoje o canal testa os programas num **Linux Debian ARM64 dentro de um container*
 | zizmor | Analisa arquivos de workflow do GitHub Actions (os `.yml` em `.github/workflows`) e aponta brechas de segurança. | Teste #12 | [guias/zizmorcore-zizmor.md](guias/zizmorcore-zizmor.md) |
 | glow | Mostra arquivos Markdown no terminal já formatados: títulos, listas, citações e tabelas. | Teste #13 | [guias/charmbracelet-glow.md](guias/charmbracelet-glow.md) |
 | Terminalizer | Grava o que você faz no terminal e promete gerar um GIF animado (ou vídeo) dessa gravação. | Teste #14 | [guias/faressoft-terminalizer.md](guias/faressoft-terminalizer.md) |
+| revelar.py (do canal) | Mostra texto escondido em um arquivo com caracteres invisíveis (bloco Unicode Tags). | Teste rápido | [guias/revelar-texto-escondido.md](guias/revelar-texto-escondido.md) |
 
 ## Como comentar REPO
 
